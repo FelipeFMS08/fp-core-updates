@@ -1,0 +1,12 @@
+{
+  "schema": "fp-core-update-v1",
+  "version": "0.1.26",
+  "notes": "# FP Core 0.1.26\n\n- As barras de rolagem (inclusive a faixa de abas das Configurações) agora seguem o tema ativo: acabam a barra escura fixa nos temas claros (Light suave e Marfim quente) e o destaque de rolagem acompanha o contraste de cada tema.\n- Instala por cima da 0.1.25 preservando dados, configurações e o perfil pessoal.",
+  "published_at": "2026-12-25T23:36:17.928Z",
+  "installer": {
+    "url": "fp-core_0.1.26_x64-setup.exe",
+    "size": 7116755,
+    "sha256": "582c62405fd4560f5f62cf446622c1708a48235c856b8408b4e53c157db279c8"
+  },
+  "signature": "sOfszt3AiJbokzlaFFf2V6k0N5neaOmoLIXv5PRLazlp3t0hY642KMBjd5LQYvJNQ59zfEunTvqvz+O8FDMjDg=="
+}
