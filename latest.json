@@ -1,12 +1,12 @@
 {
   "schema": "fp-core-update-v1",
-  "version": "0.1.27",
-  "notes": "FP Core 0.1.27 — Codex CLI no modo convencional no Windows.\r\n\r\n- Codex CLI roda sempre no modo convencional do Windows (sandbox de token restrito embutido no proprio CLI, sem privilegio de administrador e sem helper elevated): o FP Core passa -c windows.sandbox=\"unelevated\" ao codex exec, que sobrescreve o [windows] sandbox do config.toml.\r\n- Removidas a checagem que bloqueava o provedor com config pessoal elevated, a guarda de ociosidade baseada nele e o aviso de politica elevated no teste do provedor.\r\n- Mensagem de falha de helper ficou neutra (Falha na execucao de comando no sandbox do Codex CLI).",
-  "published_at": "2026-12-26T00:28:04.626Z",
+  "version": "0.1.31",
+  "notes": "## FP Core 0.1.31\n\n### Contexto longo, transporte e retomada\n- Prompts grandes não vão mais como argumento na linha de comando: Codex, Claude, Gemini, Antigravity e OpenCode recebem o texto por stdin, arquivo temporário privado ou protocolo de streaming, evitando o limite do Windows.\n- Histórico de conversas e missões ganhou orçamento de contexto por modelo, com resumo incremental, memória e recuperação sob demanda sem truncamento silencioso; quando o conteúdo essencial não cabe, o app avisa em vez de cortar.\n- Retomada de execução interrompida é mais segura: reaproveita etapas já concluídas, bloqueia dependências quebradas e rejeita retomar uma execução já concluída.\n- Falhas de permissão, contexto, transporte, cota, sessão, autenticação e CLI ausente agora são classificadas separadamente.\n\n### Interface e fluxo de trabalho\n- Conversa permanente por projeto, separada das missões, com conversa geral do projeto e conversas individuais por especialista; especialistas podem pedir ajuda uns aos outros.\n- Painel Geral com visão de projetos e missões, separado da tela de gestão de Projetos e pastas.\n- Rolagem das conversas e das missões acompanha respostas em tempo real, pausa quando você sobe o histórico e retoma ao voltar ao fim.\n- Cabeçalho com logo Monolito C, abas de missão fixas e ajuste de layout para janelas estreitas (390 px) sem sobreposição.\n- Seletor nativo de pasta e revogação de acesso em duas etapas, preservando os arquivos da pasta.\n- Exclusão de agente com confirmação segura, preservando histórico, e controle de esforço (effort) por agente nos modelos do OpenCode Go que expõem variantes.\n\n### Codex e segurança\n- Codex CLI roda no modo convencional do Windows, sem sandbox elevado nem privilégio de administrador; propostas de alteração de dados são validadas e aplicadas pelo Core, sem auto-review.\n- Ajustes de alteração restritos a renomeação e correções de isolamento de repositório evitam aplicar mudanças fora do projeto autorizado.\n\n### Atualização automática\n- O próprio app verifica este feed assinado (Ed25519), confere SHA-256 e tamanho do instalador, mostra a prévia das novidades e aplica a atualização no fechamento seguro ou na próxima abertura, sem interromper tarefas em andamento.",
+  "published_at": "2026-12-26T15:57:44.761Z",
   "installer": {
-    "url": "fp-core_0.1.27_x64-setup.exe",
-    "size": 7118622,
-    "sha256": "1c61fac0e7fdac7aaca8fd9d676531abaee848f25705908c9009235f25c54a5b"
+    "url": "fp-core_0.1.31_x64-setup.exe",
+    "size": 7255431,
+    "sha256": "81118001e537031c849c4d9295482fb7f1e96cb3d8f0ed85afdfaa8c64624f55"
   },
-  "signature": "cpn4eHAiOD2GGuxqxPd0wxR8BHS+6AnRTwyGY8PmcHD351QxAlazyWbCH4Cr+YdU9+8mHSh9QHCu0Qrje2+ABQ=="
+  "signature": "Bn304AZ6DlL2gCaDicqEk2HqmIf/hkYUS9PtdnUOqaBOUHFzY9gbX2zltXBpG/98gCGVtkKuSHV6rABKzybrBQ=="
 }
