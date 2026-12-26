@@ -1,12 +1,12 @@
 {
   "schema": "fp-core-update-v1",
-  "version": "0.1.26",
-  "notes": "# FP Core 0.1.26\n\n- As barras de rolagem (inclusive a faixa de abas das Configurações) agora seguem o tema ativo: acabam a barra escura fixa nos temas claros (Light suave e Marfim quente) e o destaque de rolagem acompanha o contraste de cada tema.\n- Instala por cima da 0.1.25 preservando dados, configurações e o perfil pessoal.",
-  "published_at": "2026-12-25T23:36:17.928Z",
+  "version": "0.1.27",
+  "notes": "FP Core 0.1.27 — Codex CLI no modo convencional no Windows.\r\n\r\n- Codex CLI roda sempre no modo convencional do Windows (sandbox de token restrito embutido no proprio CLI, sem privilegio de administrador e sem helper elevated): o FP Core passa -c windows.sandbox=\"unelevated\" ao codex exec, que sobrescreve o [windows] sandbox do config.toml.\r\n- Removidas a checagem que bloqueava o provedor com config pessoal elevated, a guarda de ociosidade baseada nele e o aviso de politica elevated no teste do provedor.\r\n- Mensagem de falha de helper ficou neutra (Falha na execucao de comando no sandbox do Codex CLI).",
+  "published_at": "2026-12-26T00:28:04.626Z",
   "installer": {
-    "url": "fp-core_0.1.26_x64-setup.exe",
-    "size": 7116755,
-    "sha256": "582c62405fd4560f5f62cf446622c1708a48235c856b8408b4e53c157db279c8"
+    "url": "fp-core_0.1.27_x64-setup.exe",
+    "size": 7118622,
+    "sha256": "1c61fac0e7fdac7aaca8fd9d676531abaee848f25705908c9009235f25c54a5b"
   },
-  "signature": "sOfszt3AiJbokzlaFFf2V6k0N5neaOmoLIXv5PRLazlp3t0hY642KMBjd5LQYvJNQ59zfEunTvqvz+O8FDMjDg=="
+  "signature": "cpn4eHAiOD2GGuxqxPd0wxR8BHS+6AnRTwyGY8PmcHD351QxAlazyWbCH4Cr+YdU9+8mHSh9QHCu0Qrje2+ABQ=="
 }
